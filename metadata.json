@@ -1,0 +1,5 @@
+{
+  "name": "Mega-Sena Simulator Pro",
+  "description": "A high-end web application for creating and managing Mega-Sena lottery games with AI-powered number suggestions and export capabilities.",
+  "requestFramePermissions": []
+}
